@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>STXCORE — controller deadzones, overlays and your games in one place</title>
-<meta name="description" content="Free Windows app: custom controller deadzones, FPS and music overlays, clips, and one library for your games.">
+<meta name="description" content="Free Windows app: controller deadzones, crosshair, FPS and music overlays, clips, soundboard, display colours, a game store page and one library for your games.">
 <style>
   :root { --bg:#08090c; --panel:#11141c; --line:#232a3b; --text:#f2f4f8; --dim:#9aa3ba; --accent:linear-gradient(135deg,#6e7bff,#9a6bff); }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -38,22 +38,39 @@
   <header>◼&nbsp; STXCORE</header>
 
   <section class="hero">
-    <h1>Your controller.<br><span>Your deadzones.</span></h1>
-    <p>A free Windows app that changes what your game receives from your controller, and keeps your games, overlays and clips in one place.</p>
+    <h1>Your controller.<br><span>Your whole setup.</span></h1>
+    <p>A free Windows app that shapes what your game receives from your controller, and puts your games, overlays, clips and sounds in one place.</p>
     <a class="button" href="https://github.com/JalenKane/blackbox/releases/latest/download/STXCORE-Setup.exe">Download for Windows</a>
-    <div class="small">Free · Windows 10 (2004) or newer · about 150 MB</div>
+    <div class="small">Free · Windows 10 (2004) or newer · about 150 MB · free account needed</div>
   </section>
 
   <img class="shot" src="controller.png" width="1264" height="781" alt="STXCORE Controller Studio with stick deadzone settings and a controller diagram">
 
-  <h2>What it does</h2>
+  <h2>Controller and games</h2>
   <div class="grid">
-    <div class="card"><h3>Controller Studio</h3><p>Circle, square and cross deadzones, response curves, trigger settings, button remapping, turbo and per-game profiles.</p></div>
-    <div class="card"><h3>One library</h3><p>Finds games from Steam, Epic and other launchers, and lets you add any program yourself.</p></div>
-    <div class="card"><h3>Overlays</h3><p>An FPS counter and a music card with playback buttons, volume and lyrics when available.</p></div>
-    <div class="card"><h3>Clips and screenshots</h3><p>Save the last moments with a shortcut, with sound, using your graphics card's encoder.</p></div>
+    <div class="card"><h3>Controller Studio</h3><p>Circle, square and cross deadzones, response curves, trigger settings, remapping, turbo and per-game profiles, with detailed DualSense, DualShock 4 and Xbox diagrams.</p></div>
+    <div class="card"><h3>One library</h3><p>Your installed games from Steam, Epic and other launchers, plus any program you add yourself.</p></div>
+    <div class="card"><h3>Store</h3><p>Steam deals, top sellers, new and upcoming games, Epic's free games and Steam search. You buy on Steam or Epic.</p></div>
     <div class="card"><h3>Big screen mode</h3><p>Browse and launch your games with a controller.</p></div>
     <div class="card"><h3>Playtime and storage</h3><p>See how long you have played and what is filling your drives.</p></div>
+    <div class="card"><h3>Shortcuts your way</h3><p>Use almost any key or combination, including arrows and F-keys.</p></div>
+  </div>
+
+  <h2>While you play</h2>
+  <div class="grid">
+    <div class="card"><h3>Crosshair overlay</h3><p>Seven shapes, a colour wheel, size, thickness and gap, and as many saved crosshairs as you like.</p></div>
+    <div class="card"><h3>FPS and music overlays</h3><p>A performance counter and a music card with playback buttons, volume and lyrics when available.</p></div>
+    <div class="card"><h3>Spotify search</h3><p>Search and start songs from the overlay. Needs Spotify Premium and a short one-time setup.</p></div>
+    <div class="card"><h3>Music keys</h3><p>Pause, skip, and jump to any volume level you choose with a smooth ramp.</p></div>
+    <div class="card"><h3>Soundboard</h3><p>Add sounds from MyInstants or your own files and play them with a key.</p></div>
+    <div class="card"><h3>Display colours</h3><p>Movie, Vivid, See in the dark and Night presets, with brightness, contrast, gamma and warmth sliders.</p></div>
+  </div>
+
+  <h2>Capture</h2>
+  <div class="grid">
+    <div class="card"><h3>Clips</h3><p>Save the last moments with a key, with sound, using your graphics card's encoder. See roughly how big each clip will be.</p></div>
+    <div class="card"><h3>Voice command</h3><p>Turn it on and say "core clip that" while recording. It uses Windows' offline speech recognition.</p></div>
+    <div class="card"><h3>Screenshots</h3><p>Grab your screen with a key, in or out of a game.</p></div>
   </div>
 
   <h2>Music without leaving the game</h2>
@@ -62,17 +79,20 @@
   <h2>Before you install</h2>
   <div class="notes card">
     <ul>
+      <li>You create a free account (username and password) the first time. You stay signed in, and each account works on one PC.</li>
+      <li>For accounts, STXCORE stores your username, a scrambled form of your password, a random number for your PC, the app version and when you last used it. There is no password reset by email; ask through the link below to have an account reset or deleted.</li>
       <li>The installer is not code-signed, so Windows may show a SmartScreen warning.</li>
       <li>Changing controller input needs two third-party drivers, <a href="https://github.com/nefarius/ViGEmBus">ViGEmBus</a> and <a href="https://github.com/nefarius/HidHide">HidHide</a>. The app offers to set them up and Windows asks for your approval.</li>
       <li>Recording clips needs a one-time FFmpeg download from inside the app.</li>
       <li>Overlays show over windowed and borderless games, not exclusive fullscreen.</li>
-      <li>Some online games restrict macros or turbo buttons. Check a game's rules before using them.</li>
-      <li>STXCORE goes online for cover art (Steam and Wikipedia), lyrics if you turn them on (lrclib.net), and updates (GitHub).</li>
-      <li>It is a young project. Please <a href="https://github.com/JalenKane/blackbox/issues">report problems</a>.</li>
+      <li>Some online games restrict macros, turbo buttons or crosshair overlays. Check a game's rules before using them.</li>
+      <li>Soundboard sounds play through your speakers. Friends in voice chat don't hear them without a virtual microphone program.</li>
+      <li>STXCORE goes online to sign you in (Cloudflare), for updates (GitHub), cover art (Steam and Wikipedia), and the features you use: the Store (Steam and Epic), sounds (MyInstants), lyrics (lrclib.net) and Spotify.</li>
+      <li>It is a young project. Please <a href="https://github.com/JalenKane/blackbox/issues">report problems</a>. Don't put passwords or private details in a report, because reports are public.</li>
     </ul>
   </div>
 
-  <footer>STXCORE is an independent project, not affiliated with Sony, Microsoft, Valve, Epic Games or any other company named here.<br>
+  <footer>STXCORE is an independent project, not affiliated with Sony, Microsoft, Valve, Epic Games, Spotify, MyInstants or any other company named here.<br>
     <a href="https://github.com/JalenKane/blackbox">Source and release notes</a></footer>
 </div>
 </body>
