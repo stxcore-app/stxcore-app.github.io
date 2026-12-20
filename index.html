@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <title>STXCORE — controller deadzones, overlays and your games in one place</title>
 <meta name="description" content="Free Windows app: controller deadzones, crosshair, FPS and music overlays, clips, soundboard, display colours, a game store page and one library for your games.">
 <style>
@@ -10,7 +12,8 @@
   * { box-sizing:border-box; margin:0; padding:0; }
   body { background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif; }
   .wrap { max-width:1060px; margin:0 auto; padding:0 22px; }
-  header { padding:22px 0; font-weight:700; letter-spacing:.04em; }
+  header { padding:22px 0; font-weight:700; letter-spacing:.04em; display:flex; align-items:center; gap:12px; }
+  header img { width:40px; height:40px; margin:0; border-radius:10px; }
   .hero { text-align:center; padding:56px 0 34px; }
   h1 { font-size:clamp(34px,6vw,60px); line-height:1.1; letter-spacing:-.02em; }
   h1 span { background:var(--accent); -webkit-background-clip:text; background-clip:text; color:transparent; }
@@ -35,7 +38,7 @@
 </head>
 <body>
 <div class="wrap">
-  <header>◼&nbsp; STXCORE</header>
+  <header><img src="icon.png" width="40" height="40" alt="">STXCORE</header>
 
   <section class="hero">
     <h1>Your controller.<br><span>Your whole setup.</span></h1>
